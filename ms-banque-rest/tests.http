@@ -1,0 +1,45 @@
+### GET tous les comptes (JSON)
+GET http://localhost:8082/banque/comptes
+Accept: application/json
+
+### GET tous les comptes (XML)
+GET http://localhost:8082/banque/comptes
+Accept: application/xml
+
+### GET un compte
+GET http://localhost:8082/banque/comptes/1
+Accept: application/json
+
+### GET compte inexistant (404)
+GET http://localhost:8082/banque/comptes/999
+
+### POST (JSON)
+POST http://localhost:8082/banque/comptes
+Content-Type: application/json
+Accept: application/json
+
+{"solde": 1500.0, "dateCreation": "2024-11-01", "type": "COURANT"}
+
+### POST (XML)
+POST http://localhost:8082/banque/comptes
+Content-Type: application/xml
+Accept: application/xml
+
+<compte><solde>1500.0</solde><dateCreation>2024-11-01</dateCreation><type>COURANT</type></compte>
+
+### PUT (JSON)
+PUT http://localhost:8082/banque/comptes/1
+Content-Type: application/json
+Accept: application/json
+
+{"solde": 2000.0, "dateCreation": "2024-11-01", "type": "EPARGNE"}
+
+### PUT (XML)
+PUT http://localhost:8082/banque/comptes/1
+Content-Type: application/xml
+Accept: application/xml
+
+<compte><solde>2000.0</solde><dateCreation>2024-11-01</dateCreation><type>EPARGNE</type></compte>
+
+### DELETE
+DELETE http://localhost:8082/banque/comptes/1

@@ -1,0 +1,7 @@
+Les 4 images de ce dossier sont celles fournies avec l'énoncé du TP (données du 05/11/2024).
+Pour des captures personnelles, remplacez-les en gardant les mêmes noms de fichier :
+
+h2-console.png   -> http://localhost:8082/h2-console  (SELECT * FROM COMPTE)
+swagger-ui.png   -> http://localhost:8082/swagger-ui.html
+soapui-json.png  -> GET /banque/comptes avec Accept: application/json
+soapui-xml.png   -> GET /banque/comptes avec Accept: application/xml
